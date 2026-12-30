@@ -79,7 +79,7 @@ Stryker가 만든 변이 중에는 `amount >= 30000`도 있었다. 정책대로 
 
 실험도 작다. 열 줄이 안 되는 함수 하나와 모델 하나로 했고, 버그도 직접 넣은 것이다. 비율을 다른 코드에 그대로 옮길 수는 없다.
 
-규모가 더 큰 연구로는 [On the Risks of using LLM-Generated Tests for Regression Testing](https://arxiv.org/abs/2610.11835)이 있다. SciPy, Qiskit, pandas의 PR 145개에 결함을 넣고 LLM에게 회귀 테스트를 쓰게 했다. 프로젝트에 따라 생성된 테스트의 8~17%가 결함을 정답으로 굳혔고, 결함을 드러낸 테스트는 2.4~4.8%였다. 저자들은 기대값을 현재 코드의 출력이 아닌 명세나 PR 설명과 대조하라고 권한다.
+규모가 더 큰 연구로는 [On the Risks of using LLM-Generated Tests for Regression Testing](https://arxiv.org/abs/2610.11835)이 있다. SciPy, Qiskit, pandas의 PR 145개에 결함을 넣고 LLM에게 회귀 테스트를 쓰게 했다. 프로젝트에 따라 생성된 테스트의 8\~17%가 결함을 정답으로 굳혔고, 결함을 드러낸 테스트는 2.4\~4.8%였다. 저자들은 기대값을 현재 코드의 출력이 아닌 명세나 PR 설명과 대조하라고 권한다.
 
 ## 현재 동작을 고정하는 테스트가 필요할 때
 
